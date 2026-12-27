@@ -18,6 +18,7 @@ irm https://raw.githubusercontent.com/pleblang/pleb/main/install.ps1 | iex
 
 ## Documentation & Agent Context
 
+- **Quickstart (5 min):** https://pleblang.github.io/pleb/docs/quickstart/
 - **Online Docs & Package Portal:** https://pleblang.github.io/pleb/
 - **Standard Library Reference:** https://pleblang.github.io/pleb/pkg/
 - **Laws & Proofs Guide:** https://pleblang.github.io/pleb/docs/laws/
@@ -29,6 +30,7 @@ irm https://raw.githubusercontent.com/pleblang/pleb/main/install.ps1 | iex
 | Repository | Purpose |
 | --- | --- |
 | [`pleblang/pleb`](https://github.com/pleblang/pleb) | Self-hosted compiler, 56-module `std/*`, Lean `4.34.0` + Bend proofs, docs, and package manager |
+| [`pleblang/pleb-examples`](https://github.com/pleblang/pleb-examples) | 6 progressive runnable example tracks (incl. Lean `4.34.0` replay CI) |
 | [`pleblang/tree-sitter-pleb`](https://github.com/pleblang/tree-sitter-pleb) | Tree-sitter grammar and editor highlight queries |
 | [`pleblang/pleb-vscode`](https://github.com/pleblang/pleb-vscode) | Official extension for VS Code, Cursor, and OpenVSX |
 | [`pleblang/pleb-mcp`](https://github.com/pleblang/pleb-mcp) | Official Model Context Protocol (MCP) server and Agent Skill |
