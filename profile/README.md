@@ -6,24 +6,27 @@ Pleb is a self-hosted compiled systems language with ownership and borrowing wit
 
 ## Quick Start
 
+**Try in Browser:** https://play.pleblang.org
+
 **Linux & macOS:**
 ```sh
-curl -fsSL https://raw.githubusercontent.com/pleblang/pleb/main/install.sh | sh
+curl -fsSL https://pleblang.org/install.sh | sh
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/pleblang/pleb/main/install.ps1 | iex
+irm https://pleblang.org/install.ps1 | iex
 ```
 
 ## Documentation & Agent Context
 
-- **Quickstart (5 min):** https://pleblang.github.io/pleb/docs/quickstart/
-- **Online Docs & Package Portal:** https://pleblang.github.io/pleb/
-- **Standard Library Reference:** https://pleblang.github.io/pleb/pkg/
-- **Laws & Proofs Guide:** https://pleblang.github.io/pleb/docs/laws/
-- **LLM Documentation Index:** https://pleblang.github.io/pleb/llms.txt
-- **Compact Language Brief (<= 1,500 tokens):** https://pleblang.github.io/pleb/llm/lang-brief.md
+- **Interactive Playground:** https://play.pleblang.org
+- **Online Docs & Package Portal:** https://pleblang.org/
+- **Quickstart (5 min):** https://pleblang.org/docs/quickstart/
+- **Standard Library Reference:** https://pleblang.org/pkg/
+- **Laws & Proofs Guide:** https://pleblang.org/docs/laws/
+- **LLM Documentation Index:** https://pleblang.org/llms.txt
+- **Compact Language Brief (<= 1,500 tokens):** https://pleblang.org/llm/lang-brief.md
 
 ## Repositories
 
