@@ -22,7 +22,7 @@ irm https://pleblang.org/install.ps1 | iex
 - **Online Docs & Package Portal:** https://pleblang.org/
 - **Quickstart (5 min):** https://pleblang.org/docs/quickstart/
 - **Standard Library Reference:** https://pleblang.org/pkg/
-- **Laws & Proofs Guide:** https://pleblang.org/docs/laws/
+- **Laws Guide:** https://pleblang.org/docs/laws/
 - **LLM Documentation Index:** https://pleblang.org/llms.txt
 - **Compact Language Brief (<= 1,500 tokens):** https://pleblang.org/llm/lang-brief.md
 
