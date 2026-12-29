@@ -1,8 +1,6 @@
 # Pleb
 
-**Safe by ownership, simple by design, and proved by law.**
-
-Pleb is a self-hosted compiled systems language with ownership and borrowing without GC, test-like `law` specifications independently replayed in **Lean `4.34.0`**, decidable compile-time checking, a single total `err` channel, canonical formatting (`pleb fmt`), a 56-module zero-dependency standard library, and direct native `-O2` binaries.
+Pleb is a self-hosted compiled systems language with ownership and borrowing without GC, test-like `law` specifications independently replayed in **Lean `4.34.0`**, decidable compile-time checking, a single total `err` channel, canonical formatting (`pleb fmt`), a 59-module bundled standard library (326 Lean-replayed laws), and direct native ELF64/PE32+ emission with no LLVM, C compiler, or external linker. v1.0 Tier 1 targets are Linux x86-64 and Windows x86-64; macOS and Linux ARM64 are planned for v1.1.
 
 ## Quick Start
 
@@ -32,7 +30,7 @@ irm https://pleblang.org/install.ps1 | iex
 
 | Repository | Purpose |
 | --- | --- |
-| [`pleblang/pleb`](https://github.com/pleblang/pleb) | Self-hosted compiler, 56-module `std/*`, Lean `4.34.0` + Bend proofs, docs, and package manager |
+| [`pleblang/pleb`](https://github.com/pleblang/pleb) | Self-hosted compiler, 59-module `std/*`, Lean `4.34.0` + Bend proofs, docs, and package manager |
 | [`pleblang/pleb-examples`](https://github.com/pleblang/pleb-examples) | 6 progressive runnable example tracks (incl. Lean `4.34.0` replay CI & `1.34 MB` `FROM scratch` HTTP container) |
 | [`pleblang/tree-sitter-pleb`](https://github.com/pleblang/tree-sitter-pleb) | Tree-sitter grammar and editor highlight queries |
 | [`pleblang/pleb-vscode`](https://github.com/pleblang/pleb-vscode) | Official extension for VS Code, Cursor, and OpenVSX |
