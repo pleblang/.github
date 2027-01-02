@@ -1,6 +1,6 @@
 # Pleb
 
-Pleb is a self-hosted compiled systems language with ownership and borrowing without GC, test-like `law` specifications independently replayed in **Lean `4.34.0`**, decidable compile-time checking, a single total `err` channel, canonical formatting (`pleb fmt`), a 59-module bundled standard library (326 Lean-replayed laws), and direct native ELF64/PE32+ emission with no LLVM, C compiler, or external linker. v0.9 Tier 1 targets are Linux x86-64 and Windows x86-64; macOS and Linux ARM64 are planned for v1.0.
+Pleb is a self-hosted compiled systems language with ownership and borrowing without GC, test-like `law` specifications independently replayed in **Lean `4.34.0`**, decidable compile-time checking, a single total `err` channel, canonical formatting (`pleb fmt`), a 59-module bundled standard library (326 Lean-replayed laws), and direct native ELF64/PE32+ emission with no LLVM, C compiler, or external linker. v0.9 Tier 1 targets are Linux x86-64 and Windows x86-64; macOS Tier 1 and deterministic IR VM optimizations are landing in v0.9.x before v1.0 (Linux ARM64 Tier 1 and unboxed containers).
 
 ## Quick Start
 
